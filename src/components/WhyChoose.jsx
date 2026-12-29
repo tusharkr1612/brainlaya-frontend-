@@ -35,9 +35,9 @@ function WhyChoose() {
           What comes with every course
         </h2>
 
-        <div className="mt-12 grid grid-cols-4 gap-px overflow-hidden rounded-2xl border border-surface-dim bg-surface-dim max-lg:grid-cols-2 max-sm:grid-cols-1">
+        <div className="mt-12 grid grid-cols-4 gap-6 max-lg:grid-cols-2 max-sm:grid-cols-1">
           {FEATURES.map(({ icon: Icon, tint, ink, title, body }) => (
-            <div key={title} className="bg-surface-container-lowest p-6">
+            <div key={title} className="rounded-2xl border border-surface-dim bg-surface-container-lowest p-6">
               <span className="flex h-10 w-10 items-center justify-center rounded-lg" style={{ background: tint, color: ink }}>
                 <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
               </span>
